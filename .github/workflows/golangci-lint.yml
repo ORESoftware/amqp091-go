@@ -22,7 +22,7 @@ jobs:
           go-version: 'stable'
           check-latest: true
       - uses: actions/checkout@v7
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: latest
           only-new-issues: false
